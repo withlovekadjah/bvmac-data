@@ -11,17 +11,14 @@ back to the other one.
 
 ## Install
 
-After release to PyPI, install with one command:
+Install from PyPI with:
 
 ```bash
-pip install bvmac-data
+python -m pip install bvmac-data
 ```
 
-The package is not published on PyPI yet. To install from a downloaded or
-cloned source folder, open a terminal in its root and run
-`python -m pip install .`. Python 3.10 or newer is required. A GitHub release
-will provide a reviewed source download; PyPI installation will work only
-after a separate PyPI release.
+Python 3.10 or newer is required. To install from a downloaded or cloned source
+folder instead, open a terminal in its root and run `python -m pip install .`.
 
 ## License and reuse
 
